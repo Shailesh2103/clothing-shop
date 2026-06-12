@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wild Fire | Premium Menswear & Liquid Fashion</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SVG Gooey Liquid Filter -->
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: none;">
+        <defs>
+            <filter id="liquid-goo">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="blur" />
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 25 -10" result="goo" />
+                <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- Liquid Background Blobs -->
+    <div class="liquid-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-area">
+                <img src="images/logo.jpg" alt="Wild Fire Logo" class="logo-img">
+                <span class="logo-text">WILD FIRE</span>
+            </a>
+            
+            <nav class="navbar-wrapper">
+                <ul class="nav-links">
+                    <div class="nav-indicator"></div>
+                    <li class="nav-item active"><a href="#" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#shop" class="nav-link">Shop</a></li>
+                    <li class="nav-item"><a href="#collection" class="nav-link">Collection</a></li>
+                    <li class="nav-item"><a href="#footer" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn search-toggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="action-btn cart-toggle" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="action-btn profile-btn" aria-label="Profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </button>
+                <button class="menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div class="mobile-drawer">
+        <ul class="mobile-nav-links">
+            <li><a href="#" class="mobile-link">Home</a></li>
+            <li><a href="#shop" class="mobile-link">Shop</a></li>
+            <li><a href="#collection" class="mobile-link">Collection</a></li>
+            <li><a href="#footer" class="mobile-link">About</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content Section -->
+    <main>
+        
+        <!-- Hero Slider Section -->
+        <section class="hero-slider-section">
+            <div class="hero-slider">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <div class="slide-image-container">
+                        <img src="images/hero_slider_1.png" alt="Wild Fire Menswear Streetwear" class="slide-img">
+                        <div class="liquid-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <span class="slide-subtitle">WILD FIRE STREETWEAR</span>
+                        <h1 class="slide-title">IGNITE YOUR<br><span class="highlight-text">PASSION</span></h1>
+                        <p class="slide-desc">Unleash your true style with our liquid aesthetic menswear collection. Fluid silhouettes, premium fabrics, designed for the bold.</p>
+                        <div class="slide-cta">
+                            <a href="#shop" class="btn-primary"><span>Shop Collection</span></a>
+                            <a href="#collection" class="btn-outline"><span>Explore Lookbook</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <div class="slide-image-container">
+                        <img src="images/hero_slider_2.png" alt="Wild Fire Menswear Formalwear" class="slide-img">
+                        <div class="liquid-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <span class="slide-subtitle">WILD FIRE CLASSICS</span>
+                        <h1 class="slide-title">FLUID<br><span class="highlight-text">EXPRESSION</span></h1>
+                        <p class="slide-desc">Tailored elegance meets organic fluidity. Discover premium double-breasted blazers, traditional Jodis, and modern formal cuts.</p>
+                        <div class="slide-cta">
+                            <a href="#shop" class="btn-primary"><span>Shop Formal</span></a>
+                            <a href="#collection" class="btn-outline"><span>Our Heritage</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Dots -->
+            <div class="slider-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+            </div>
+
+            <!-- Slider Controls -->
+            <button class="slider-control prev" aria-label="Previous Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            </button>
+            <button class="slider-control next" aria-label="Next Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+        </section>
+
+        <!-- Brand Vision Banner (Micro-Interaction) -->
+        <section class="vision-banner">
+            <div class="vision-container">
+                <div class="vision-card glass-panel">
+                    <div class="vision-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ff4d22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>
+                    </div>
+                    <h3>Organic Fluidity</h3>
+                    <p>Designed to conform to your movement. Clothes that look like molten fire and feel like a second skin.</p>
+                </div>
+                <div class="vision-card glass-panel">
+                    <div class="vision-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ff2a6d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon><line x1="12" y1="22" x2="12" y2="12"></line><line x1="22" y1="8.5" x2="12" y2="12"></line><line x1="2" y1="8.5" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3>Premium Materials</h3>
+                    <p>Woven from sustainable cotton, organic silks, and rich linen blends that sustain long-term freshness.</p>
+                </div>
+                <div class="vision-card glass-panel">
+                    <div class="vision-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#8a2be2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3>Ethically Crafted</h3>
+                    <p>We source materials directly from local weavers, offering clothing that carries deep cultural heritage.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Gallery Section -->
+        <section id="shop" class="shop-section">
+            <div class="section-header">
+                <span class="section-tag">OUR COLLECTION</span>
+                <h2 class="section-title">THE LIQUID DROPS</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <!-- Tab Navigation (Liquid Theme Indicator) -->
+            <div class="tabs-container-outer">
+                <div class="tabs-container glass-panel">
+                    <div class="tab-indicator"></div>
+                    <button class="tab-btn active" data-category="all">All Drops</button>
+                    <button class="tab-btn" data-category="shirt">Shirt</button>
+                    <button class="tab-btn" data-category="tshirt">T-Shirt</button>
+                    <button class="tab-btn" data-category="jeans">Jeans</button>
+                    <button class="tab-btn" data-category="formal">Formal</button>
+                    <button class="tab-btn" data-category="jodi">Jodi</button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-grid">
+                
+                <!-- Product 1 (Shirt) -->
+                <div class="product-card glass-panel" data-category="shirt" data-id="s1">
+                    <div class="product-image-area">
+                        <span class="product-badge">New</span>
+                        <img src="images/prod_shirt.png" alt="Ember Linen Casual Shirt" class="product-img">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ember Linen Casual Shirt</h3>
+                        <p class="product-price">$65.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="S">S</button>
+                                <button class="size-option active" data-size="M">M</button>
+                                <button class="size-option" data-size="L">L</button>
+                                <button class="size-option" data-size="XL">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 (Shirt Variation) -->
+                <div class="product-card glass-panel" data-category="shirt" data-id="s2">
+                    <div class="product-image-area">
+                        <img src="images/prod_shirt.png" alt="Eclipse Linen Casual Shirt" class="product-img style-hue-shift">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Eclipse Linen Casual Shirt</h3>
+                        <p class="product-price">$60.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="S">S</button>
+                                <button class="size-option active" data-size="M">M</button>
+                                <button class="size-option" data-size="L">L</button>
+                                <button class="size-option" data-size="XL">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 (T-shirt) -->
+                <div class="product-card glass-panel" data-category="tshirt" data-id="t1">
+                    <div class="product-image-area">
+                        <span class="product-badge hot">Trending</span>
+                        <img src="images/prod_tshirt.png" alt="Pyro Graphic Oversized Tee" class="product-img">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pyro Graphic Oversized Tee</h3>
+                        <p class="product-price">$45.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="S">S</button>
+                                <button class="size-option" data-size="M">M</button>
+                                <button class="size-option active" data-size="L">L</button>
+                                <button class="size-option" data-size="XL">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 (T-shirt Variation) -->
+                <div class="product-card glass-panel" data-category="tshirt" data-id="t2">
+                    <div class="product-image-area">
+                        <img src="images/prod_tshirt.png" alt="Nebula Graphic Streetwear Tee" class="product-img style-hue-shift-blue">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Nebula Graphic Streetwear Tee</h3>
+                        <p class="product-price">$40.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option active" data-size="S">S</button>
+                                <button class="size-option" data-size="M">M</button>
+                                <button class="size-option" data-size="L">L</button>
+                                <button class="size-option" data-size="XL">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 (Jeans) -->
+                <div class="product-card glass-panel" data-category="jeans" data-id="j1">
+                    <div class="product-image-area">
+                        <img src="images/prod_jeans.png" alt="Wildfire Distressed Indigo Jeans" class="product-img">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wildfire Distressed Jeans</h3>
+                        <p class="product-price">$85.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="30">30</button>
+                                <button class="size-option active" data-size="32">32</button>
+                                <button class="size-option" data-size="34">34</button>
+                                <button class="size-option" data-size="36">36</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 (Jeans Variation) -->
+                <div class="product-card glass-panel" data-category="jeans" data-id="j2">
+                    <div class="product-image-area">
+                        <img src="images/prod_jeans.png" alt="Obsidian Relaxed Denim Jeans" class="product-img style-hue-shift-dark">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Obsidian Relaxed Denim Jeans</h3>
+                        <p class="product-price">$90.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="30">30</button>
+                                <button class="size-option" data-size="32">32</button>
+                                <button class="size-option active" data-size="34">34</button>
+                                <button class="size-option" data-size="36">36</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7 (Formal) -->
+                <div class="product-card glass-panel" data-category="formal" data-id="f1">
+                    <div class="product-image-area">
+                        <span class="product-badge premium">Luxury</span>
+                        <img src="images/prod_formal.png" alt="Charcoal Double-Breasted Blazer" class="product-img">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Charcoal Double Blazer</h3>
+                        <p class="product-price">$145.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="48">48</button>
+                                <button class="size-option active" data-size="50">50</button>
+                                <button class="size-option" data-size="52">52</button>
+                                <button class="size-option" data-size="54">54</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 8 (Jodi) -->
+                <div class="product-card glass-panel" data-category="jodi" data-id="jd1">
+                    <div class="product-image-area">
+                        <span class="product-badge premium">Exclusive</span>
+                        <img src="images/prod_jodi.png" alt="Emerald Luxury Silk Kurta Set" class="product-img">
+                        <div class="card-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Emerald Luxury Silk Jodi</h3>
+                        <p class="product-price">$125.00</p>
+                        
+                        <!-- Size Selection -->
+                        <div class="size-selection-wrapper">
+                            <span class="size-label">Select Size:</span>
+                            <div class="size-options">
+                                <button class="size-option" data-size="S">S</button>
+                                <button class="size-option active" data-size="M">M</button>
+                                <button class="size-option" data-size="L">L</button>
+                                <button class="size-option" data-size="XL">XL</button>
+                            </div>
+                        </div>
+
+                        <button class="add-to-cart-btn btn-primary-sm">
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Interactive Section -->
+        <section class="newsletter-section">
+            <div class="newsletter-card glass-panel">
+                <h2>JOIN THE IGNITION</h2>
+                <p>Subscribe to receive notifications about our exclusive liquid theme drops, flash sales, and seasonal lookbooks.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to Newsletter successfully!');">
+                    <div class="input-wrapper">
+                        <input type="email" class="newsletter-input" placeholder="Your Email Address" required>
+                        <span class="input-focus-line"></span>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <span>Subscribe</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Panel (Slide-out) -->
+    <div class="cart-drawer-overlay"></div>
+    <div class="cart-drawer glass-panel">
+        <div class="cart-drawer-header">
+            <h3>SHOPPING BAG</h3>
+            <button class="cart-close-btn" aria-label="Close Cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <div class="cart-items-container">
+            <!-- Empty Cart Message -->
+            <div class="empty-cart-message">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="20.5" r="1"></circle><circle cx="18" cy="20.5" r="1"></circle><path d="M2.5 2.5h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6l1.6-8.4H7.1"></path></svg>
+                <p>Your shopping bag is empty.</p>
+                <a href="#shop" class="btn-primary-sm cart-close-btn-link"><span>Continue Shopping</span></a>
+            </div>
+            <!-- Cart Items will be inserted here dynamically -->
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <span class="cart-subtotal-val">$0.00</span>
+            </div>
+            <button class="checkout-btn btn-primary">
+                <span>Proceed to Checkout</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay"></div>
+    <div class="product-modal glass-panel">
+        <button class="modal-close-btn" aria-label="Close Details">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <div class="modal-grid">
+            <div class="modal-gallery">
+                <img src="images/prod_shirt.png" alt="Selected Product" class="modal-main-img">
+            </div>
+            <div class="modal-details">
+                <span class="modal-tag">WILD FIRE EXCLUSIVE</span>
+                <h2 class="modal-title">Ember Linen Casual Shirt</h2>
+                <p class="modal-price">$65.00</p>
+                
+                <div class="modal-description-wrapper">
+                    <h4>Description</h4>
+                    <p class="modal-desc">This premium article showcases the signature Wild Fire fit, featuring our premium breathable fabric. Blended with lightweight luxury textures, it moves gracefully with your body while retaining a sharp modern structure.</p>
+                </div>
+
+                <div class="modal-specs">
+                    <div class="spec-item"><strong>Fit:</strong> Contemporary Relaxed</div>
+                    <div class="spec-item"><strong>Fabric:</strong> 70% Organic Linen, 30% Bamboo Cotton</div>
+                    <div class="spec-item"><strong>Detailing:</strong> Hidden placket, natural shell buttons</div>
+                </div>
+
+                <!-- Modal Size Selector -->
+                <div class="modal-size-wrapper">
+                    <span class="size-label">Select Sizing:</span>
+                    <div class="modal-size-options">
+                        <button class="modal-size-option" data-size="S">S</button>
+                        <button class="modal-size-option active" data-size="M">M</button>
+                        <button class="modal-size-option" data-size="L">L</button>
+                        <button class="modal-size-option" data-size="XL">XL</button>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="modal-add-btn btn-primary">
+                        <span>Add to Bag</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container"></div>
+
+    <!-- Footer -->
+    <footer id="footer" class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col branding-col">
+                <a href="#" class="footer-logo">
+                    <img src="images/logo.jpg" alt="Wild Fire Footer Logo" class="footer-logo-img">
+                    <span>WILD FIRE</span>
+                </a>
+                <p class="footer-tagline">Igniting individuality through fluid streetwear and luxury cuts. Crafted for standard-setters and visual dreamers.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-3.3 19.4a10.1 10.1 0 0 1 .1-3.2v-2.7s-.6-1.1-.6-2.8c0-2.6 1.5-4.6 3.4-4.6 1.6 0 2.4 1.2 2.4 2.6 0 1.6-1 4.1-1.6 6.3a2.9 2.9 0 0 0 3 3.6c3.6 0 6.4-3.8 6.4-9.2 0-4.8-3.4-8.2-8.4-8.2A8.6 8.6 0 0 0 4 12.2c0 2.8 1.1 5.8 2.5 7.4.3.3.3.4.2.8l-.4 1.6c-.1.3-.3.4-.6.3-2.1-.9-3.4-4.2-3.4-8.1 0-6.1 4.5-11.7 12.8-11.7 6.7 0 12 4.8 12 11.2 0 6.7-4.2 12-10 12a5.2 5.2 0 0 1-4.5-2.2l-.7 2.7c-.3 1-1.2 2.2-1.8 3.1A10 10 0 1 0 12 2z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>NAVIGATE</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Shop Men's</a></li>
+                    <li><a href="#">Summer Drops</a></li>
+                    <li><a href="#">Tradition Remix</a></li>
+                    <li><a href="#">Sizing Guides</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>SUPPORT</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Sustainability Statement</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>HEADQUARTERS</h3>
+                <p class="footer-address">
+                    WILD FIRE Flagship Store<br>
+                    404 Ignis Boulevard, Suite 900<br>
+                    Fire District, FD 90210
+                </p>
+                <p class="footer-contact">
+                    Email: ignite@wildfireclothing.com<br>
+                    Tel: +1 (800) 555-FIRE
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WILD FIRE. All rights reserved. Created with a fluid state of mind.</p>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
